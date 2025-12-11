@@ -1,0 +1,47 @@
+--- START OF PDF 4 TEXT ---
+ 
+Operative Unternehmenssteuerung 2025 Übung 4: Kosten- und Erlösrechnung (Teil 4) Seite 1 von 1 
+Operative Unternehmenssteuerung – SS 2025 
+Übung 4: Ausgewählte Methoden und Systemvarianten der Kosten - und Erlösrech -
+nung (Teil 3) 
+Aufgabe 6: Erlöskontrolle 
+Die Sternenhagel Brauerei möchte für d ie Fußball-Weltmeisterschaft der Frauen die Erlöse 
+und deren Abweichungen für das Produkt „Sternenpilsner“ ermittelt und analysiert haben. Laut 
+einer Erhebung eines Marktforschungsinstituts lag das gesamte erzielte Marktvolumen (
+ ) 
+im Betrachtungszeitraum (ein Monat) bei 250.000 Litern, während man im Vorfeld von 175.000 
+Litern (
+ ) ausgegangen war. Die Marktforscher erklären diesen Effekt mit dem sehr guten 
+Wetter während der Großveranstaltung und dem hervorragenden Abschneiden der National-
+mannschaft. Der durchschnittlich erzielte Branchenpreis (
+ ) lag bei 0,70  €/Flasche (wobei 
+eine Flasche 0,5 Liter enthält). Erwartet wurde ein Plan -Branchenpreis (
+ ) von 0,65 €/Fla -
+sche. Die Sternenhagel Brauerei, die sich selbst im hohen Preissegment sieht, plante vor dem 
+Abrechnungszeitraum mit einem Absatzpreis (
+ ) von 0,80 €/Flasche. Da auf preispolitische 
+Maßnahmen vollständig verzichtet wurde, entspricht der Plan-Absatzpreis dem Ist-Absatzpreis 
+(
+ ). Dafür setzte das Unternehmen auf umfangreiche Werbemaßnahmen während der Fuß-
+ball-Weltmeisterschaft, um einen höheren Bekanntheitsgrad bei den als attraktive Zielgruppe 
+identifizierten Fußballfans zu erreichen. Die geplante Absatzmenge (
+ ) lag bei 20.000 Fla -
+schen, tatsächlich (
+ ) wurden 25.000 Flaschen abgesetzt. 
+a) Erläutern Sie kurz, wieso eine Erlösabweichungsanalyse auf Basi s von Preis- und Men-
+genabweichungen als wenig aussagekräftig eingeschätzt werden kann. 
+b) Führen Sie eine differenziert-kumulative Abweichungsanalyse durch. 
+b1)  Bestimmen Sie die gesamte Erlösabweichung und spalten Sie diese in eine endogen 
+beeinflussbare Abweichung, eine exogen beeinflusste Abweichung und eine Abwei -
+chung 2. Grades auf. 
+b2) Erklären Sie, welche Aussagen sich allgemein aus den Teilabweichungen ableiten las-
+sen und wie die von Ihnen konkret ermittelten Werte zu interpretieren sind. 
+c) Zeigen Sie am obigen Beispiel anhand geeigneter Berechnungen, wie sich die Ergebnisse 
+ändern würden, wenn statt einer differenziert-kumulativen 
+i) eine kumulative (Annahme: die exogen beeinflusste Abweichung wird zuerst be -
+stimmt), 
+ii) eine symmetrische oder 
+iii) eine alternative 
+Abweichungsanalyse angewendet worden wäre. 
+
+--- END OF PDF 4 TEXT ---
